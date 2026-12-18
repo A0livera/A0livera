@@ -27,4 +27,4 @@ Aplicación web para reservar citas en línea, con un panel para que el negocio 
 
 ## Contacto
 
-Puedes escribirme abriendo un issue en [este repositorio](https://github.com/A0livera/A0livera/issues).
+Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/anaoliveragarcia) o abrir un issue en [este repositorio](https://github.com/A0livera/A0livera/issues).
