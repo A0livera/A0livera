@@ -10,6 +10,8 @@ Aplicación web para reservar citas en línea, con un panel para que el negocio 
 
 - Calcula los horarios libres según la duración del servicio y las citas existentes
 - Evita que dos personas reserven el mismo horario a la vez
+- Avisa por correo, en segundo plano, cuando una cita se recibe, confirma o cancela
+- Permite administrar citas y servicios desde un panel con inicio de sesión
 - Incluye pruebas automatizadas que se ejecutan en GitHub Actions
 
 `Laravel 13` `PHP 8.4` `Tailwind CSS` `SQLite` `PHPUnit`
