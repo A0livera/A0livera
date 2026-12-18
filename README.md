@@ -34,6 +34,22 @@ Aplicación web para saber siempre cuál es la versión vigente de cada document
 
 `Laravel 13` `PHP 8.4` `Tailwind CSS` `SQLite` `PHPUnit`
 
+### [Gestión de solicitudes](https://github.com/A0livera/gestion-solicitudes)
+
+Aplicación web para pedir algo a otra área de la empresa y ver en qué va, en un tablero como el de un aeropuerto.
+
+**[Probar la demostración en línea](https://gestion-solicitudes-o7u2.onrender.com)** (puede tardar cerca de un minuto en abrir)
+
+**[Ver capturas de las pantallas](https://github.com/A0livera/gestion-solicitudes#un-inicio-para-cada-rol)**
+
+- Asigna a cada solicitud un código, un responsable y un plazo según su prioridad
+- Pone el plazo en pausa mientras falta una respuesta
+- Evita que dos personas tomen la misma solicitud a la vez
+- Da a cada rol su propio inicio y actualiza el tablero sin recargar la página
+- Incluye pruebas automatizadas que se ejecutan en GitHub Actions
+
+`Laravel 13` `PHP 8.4` `Tailwind CSS` `SQLite` `PHPUnit`
+
 ## Tecnologías
 
 | Área | Herramientas |
@@ -45,4 +61,6 @@ Aplicación web para saber siempre cuál es la versión vigente de cada document
 
 ## Contacto
 
-Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/anaoliveragarcia) o abrir un issue en [este repositorio](https://github.com/A0livera/A0livera/issues).
+**[Escríbeme por WhatsApp](https://wa.me/50497043826)** al +504 9704-3826.
+
+También puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/anaoliveragarcia) o abrir un issue en [este repositorio](https://github.com/A0livera/A0livera/issues).
